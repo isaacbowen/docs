@@ -53,6 +53,7 @@
   * [MacOS preferences](projects/macos-preferences.md)
 * [2026](2026/README.md)
   * [202612](2026/12/README.md)
+    * [20261205](2026/12/05.md)
     * [20261203](2026/12/03.md)
     * [20261202](2026/12/02.md)
   * [202611](2026/11/README.md)
