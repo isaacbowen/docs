@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Hello :)
@@ -47,7 +49,7 @@ I am,
 * a [practical ontologist](2025/06/22/doc-ont.md)
 * apparent scientist of the interior
 * synesthetic [uncertaintist](2025/09/03/uncertaintist.md)
-* [37](2025/12/19/) :sparkles:
+* [38](2026/12/16.md) :sparkles:
 * a mathematician now? I guess? ⇒ [github.com/lightward/foam](https://github.com/lightward/foam)
 
 ≡Isaac
